@@ -14,7 +14,7 @@ Repository ini berisi implementasi proyek UAS KDWM yang mencakup proses pengumpu
 |------------|------|
 | GitHub Profile | https://github.com/fachrurhannan |
 | Portfolio Website | https://fachrurhannan.github.io/portofolio/ |
-| Video Presentasi YouTube | SEGERA HADIR |
+| Video Presentasi YouTube | https://youtu.be/4xlWgXvr-U0?si=nGQcLzXyxega4Ax_ |
 
 ---
 
@@ -138,7 +138,7 @@ Tambahkan screenshot hasil visualisasi atau aplikasi.
 
 Link Presentasi:
 
-**YouTube:** SEGERA HADIR
+**YouTube:** https://youtu.be/4xlWgXvr-U0?si=nGQcLzXyxega4Ax_
 
 ---
 
